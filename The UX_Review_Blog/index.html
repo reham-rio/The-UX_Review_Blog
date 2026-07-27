@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>HTML&CSS-The UX_Review_Blog</title>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header id="header">
+      <div
+        style="
+          padding-block: calc(var(--spacing) * 4);
+          padding-inline: calc(var(--spacing) * 4);
+          max-width: var(--container-7xl);
+          margin-inline: auto;
+        "
+      >
+        <div
+          class="container"
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-block: calc(var(--spacing) * 3);
+            padding-inline: calc(var(--spacing) * 6);
+            background-color: var(--color-white);
+            border: 2px solid var(--color-black);
+            border-radius: var(--radius-2xl);
+          "
+        >
+          <div
+            class="logo"
+            style="
+              font-weight: var(--font-weight-extrabold);
+              font-size: var(--text-3xl);
+              line-height: var(--tw-leading, var(--text-3xl--line-height));
+            "
+          >
+            <a
+              href="./index.html"
+              style="
+                gap: calc(var(--spacing) * 2);
+                display: flex;
+                align-items: center;
+                cursor: pointer;
+              "
+            >
+              <span style="color: var(--color-brand-text)">The UX</span>
+              <span style="color: var(--color-orange-500)">Review</span>
+            </a>
+          </div>
+
+          <nav class="navbar">
+            <ul
+              style="
+                gap: calc(var(--spacing) * 4);
+                display: flex;
+                align-items: center;
+                list-style: none;
+              "
+            >
+              <li>
+                <a
+                  href="#hero"
+                  style="
+                    transition-timing-function: var(
+                      --tw-ease,
+                      var(--default-transition-timing-function)
+                    );
+                    transition-duration: var(
+                      --tw-duration,
+                      var(--default-transition-duration)
+                    );
+                    cursor: pointer;
+                  "
+                  >HOME</a
+                >
+                <img
+                  src="/images/icons/star-solid-full.png"
+                  alt=""
+                  style="
+                    color: var(--color-gray-300);
+                    font-size: var(--text-xs);
+                    line-height: var(--tw-leading, var(--text-xs--line-height));
+                    margin-left: calc(var(--spacing) * 4);
+                    display: var(--fa-display, inline-block);
+                    height: 1em;
+                    overflow: visible;
+                    vertical-align: -0.125em;
+                  "
+                />
+              </li>
+              <li>
+                <a
+                  href="#latestArticles"
+                  style="
+                    transition-timing-function: var(
+                      --tw-ease,
+                      var(--default-transition-timing-function)
+                    );
+                    transition-duration: var(
+                      --tw-duration,
+                      var(--default-transition-duration)
+                    );
+                    cursor: pointer;
+                  "
+                  >LATEST ARTICLES</a
+                >
+                <img
+                  src="/images/icons/star-solid-full.png"
+                  alt=""
+                  style="
+                    color: var(--color-gray-300);
+                    font-size: var(--text-xs);
+                    line-height: var(--tw-leading, var(--text-xs--line-height));
+                    margin-left: calc(var(--spacing) * 4);
+                    display: var(--fa-display, inline-block);
+                    height: 1em;
+                    overflow: visible;
+                    vertical-align: -0.125em;
+                  "
+                />
+              </li>
+              <li>
+                <a
+                  href="#authors"
+                  style="
+                    transition-timing-function: var(
+                      --tw-ease,
+                      var(--default-transition-timing-function)
+                    );
+                    transition-duration: var(
+                      --tw-duration,
+                      var(--default-transition-duration)
+                    );
+                    cursor: pointer;
+                  "
+                  >AUTHORS</a
+                >
+                <img
+                  src="/images/icons/star-solid-full.png"
+                  alt=""
+                  style="
+                    color: var(--color-gray-300);
+                    font-size: var(--text-xs);
+                    line-height: var(--tw-leading, var(--text-xs--line-height));
+                    margin-left: calc(var(--spacing) * 4);
+                    display: var(--fa-display, inline-block);
+                    height: 1em;
+                    overflow: visible;
+                    vertical-align: -0.125em;
+                  "
+                />
+              </li>
+              <li>
+                <a
+                  href="#community"
+                  style="
+                    transition-timing-function: var(
+                      --tw-ease,
+                      var(--default-transition-timing-function)
+                    );
+                    transition-duration: var(
+                      --tw-duration,
+                      var(--default-transition-duration)
+                    );
+                    cursor: pointer;
+                  "
+                >
+                  COMMUNITY</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <a href="#community" class="btn-subscribe">SUBSCRIBE NOW</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div
+          style="
+            opacity: 0.1;
+            inset: calc(var(--spacing) * 0);
+            position: absolute;
+          "
+        >
+          <div
+            style="
+              position: absolute;
+              top: calc(var(--spacing) * 10);
+              left: calc(var(--spacing) * 10);
+              width: calc(var(--spacing) * 32);
+              height: calc(var(--spacing) * 32);
+              background-color: var(--color-black);
+              rotate: 12deg;
+            "
+          ></div>
+          <div
+            style="
+              position: absolute;
+              top: calc(var(--spacing) * 40);
+              right: calc(var(--spacing) * 20);
+              width: calc(var(--spacing) * 24);
+              height: calc(var(--spacing) * 24);
+              background-color: var(--color-red-500);
+              rotate: -45deg;
+            "
+          ></div>
+          <div
+            style="
+              position: absolute;
+              bottom: calc(var(--spacing) * 20);
+              left: 33.3333%;
+              width: calc(var(--spacing) * 28);
+              height: calc(var(--spacing) * 28);
+              background-color: var(--color-blue-600);
+              rotate: 45deg;
+            "
+          ></div>
+        </div>
+
+        <div
+          style="
+            padding-inline: calc(var(--spacing) * 8);
+            max-width: var(--container-7xl);
+            margin-inline: auto;
+            width: 100%;
+            z-index: 10;
+            position: relative;
+          "
+        >
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+              gap: calc(var(--spacing) * 16);
+              align-items: center;
+            "
+          >
+            <div>
+              <div
+                style="
+                  background-color: var(--color-black);
+                  color: var(--color-white);
+                  padding-inline: calc(var(--spacing) * 4);
+                  padding-block: calc(var(--spacing) * 2);
+                  display: inline-block;
+                  margin-bottom: calc(var(--spacing) * 6);
+                  border: 2px solid #000;
+                  box-shadow: 3px 3px #000;
+                  rotate: -2deg;
+                "
+              >
+                <span
+                  style="
+                    font-weight: var(--font-weight-bold);
+                    font-size: var(--text-sm);
+                    line-height: var(--tw-leading, var(--text-sm--line-height));
+                  "
+                  >🔥 TRENDING NOW</span
+                >
+              </div>
+
+              <h2>
+                BRUTAL <br />
+                <span style="color: var(--color-red-600)">THOUGHTS</span> <br />
+                <span style="color: var(--color-blue-600)">BOLD IDEAS</span>
+              </h2>
+
+              <p>
+                Raw, unfiltered content about tech, design, and culture. No
+                sugar-coating, just pure truth that hits different.
+              </p>
+
+              <div class="btns" style="display: flex; align-items: center">
+                <div
+                  style="
+                    position: relative;
+                    isolation: isolate;
+                    margin-right: 16px;
+                  "
+                >
+                  <button class="btn-rocket">
+                    <img
+                      src="/images/icons/rocket-solid-full.png"
+                      alt=""
+                      style="
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        overflow: visible;
+                        vertical-align: -0.125em;
+                        box-sizing: content-box;
+                        margin-right: calc(var(--spacing) * 2);
+                      "
+                    />START READING
+                  </button>
+                </div>
+
+                <div
+                  style="
+                    position: relative;
+                    isolation: isolate;
+                    margin-right: 16px;
+                  "
+                >
+                  <button class="btn-play">
+                    <img
+                      src="/images/icons/play-solid-full.png"
+                      alt=""
+                      style="
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        overflow: visible;
+                        vertical-align: -0.125em;
+                        box-sizing: content-box;
+                        margin-right: calc(var(--spacing) * 2);
+                      "
+                    />WATCH INTRO
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative" style="position: relative">
+              <div
+                style="
+                  box-shadow: 6px 6px #000;
+                  border: 4px solid #000;
+                  rotate: 2deg;
+                  transition-duration: 0.3s;
+                  background-color: var(--color-black);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  height: calc(var(--spacing) * 96);
+                "
+              >
+                <img src="/images/hero-img.png" alt="" />
+              </div>
+
+              <div
+                style="
+                  box-shadow: 3px 3px #000;
+                  position: absolute;
+                  border: 2px solid #000;
+                  color: var(--color-white);
+                  right: calc(var(--spacing) * -4);
+                  top: calc(var(--spacing) * -4);
+                  background-color: var(--color-red-500);
+                  padding-inline: calc(var(--spacing) * 4);
+                  padding-block: calc(var(--spacing) * 2);
+                  rotate: 12deg;
+                "
+              >
+                <span style="font-weight: var(--font-weight-bold)"
+                  >FEATURED</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="latestArticles">
+        <div
+          style="
+            max-width: var(--container-7xl);
+            margin-inline: auto;
+            padding-inline: calc(var(--spacing) * 6);
+          "
+        >
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(3, minmax(0, 1fr));
+              gap: calc(var(--spacing) * 8);
+            "
+          >
+            <div style="grid-column: span 2 / span 2">
+              <div class="head">
+                <h3>LATEST ARTICLES</h3>
+                <div class="fresh">
+                  <span style="font-weight: var(--font-weight-bold)"
+                    >🔥 FRESH CONTENT</span
+                  >
+                </div>
+              </div>
+
+              <div class="arti">
+                <article class="first">
+                  <div
+                    style="
+                      display: flex;
+                      flex-direction: row;
+                      align-items: flex-start;
+                    "
+                  >
+                    <div
+                      style="
+                        margin-right: 24px;
+                        position: relative;
+                        flex-shrink: 0;
+                        margin-bottom: calc(var(--spacing) * 0);
+                      "
+                    >
+                      <img
+                        class="art-img"
+                        src="/images/user-engagement-2.jpg"
+                        alt=""
+                      />
+                      <div
+                        style="
+                          position: absolute;
+                          top: calc(var(--spacing) * -2);
+                          right: calc(var(--spacing) * -2);
+                          background-color: var(--color-red-500);
+                          color: var(--color-white);
+                          padding-inline: calc(var(--spacing) * 2);
+                          padding-block: calc(var(--spacing) * 1);
+                          font-size: var(--text-xs);
+                          line-height: var(--text-xs--line-height);
+                          font-weight: var(--font-weight-bold);
+                          border: 2px solid #000;
+                          rotate: 12deg;
+                        "
+                      >
+                        NEW
+                      </div>
+                    </div>
+
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          margin-bottom: calc(var(--spacing) * 3);
+                          background-color: var(--color-yellow-300);
+                          border: 2px solid #000;
+                          box-shadow: 3px 3px #000;
+                          font-weight: var(--font-weight-bold);
+                          font-size: var(--text-xs);
+                          line-height: var(--text-xs--line-height);
+                          padding-block: calc(var(--spacing) * 1);
+                          padding-inline: calc(var(--spacing) * 3);
+                          rotate: -1deg;
+                          display: inline-block;
+                        "
+                      >
+                        TECH
+                      </div>
+                      <h4>Why Your Website Needs More Edge</h4>
+                      <p>
+                        Exploring the psychological impact of bold, unapologetic
+                        design choices on user engagement and brand perception
+                        in the digital age.
+                      </p>
+                      <div class="spans">
+                        <span class="sp-one">
+                          <img
+                            src="/images/icons/user-solid-full.png"
+                            alt=""
+                          />BY ALEX BRUTAL</span
+                        >
+                        <span class="sp-two">
+                          <img
+                            src="/images/icons/calendar-solid-full.png"
+                            alt=""
+                          />JAN 8, 2025</span
+                        >
+                        <span class="sp-three">
+                          <img
+                            src="/images/icons/clock-solid-full.png"
+                            alt=""
+                          />4 MIN READ</span
+                        >
+                        <span class="sp-four">
+                          <img
+                            src="/images/icons/heart-solid-full-red.png"
+                            alt=""
+                          />203</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </article>
+                <article class="second">
+                  <div
+                    style="
+                      display: flex;
+                      flex-direction: row;
+                      align-items: flex-start;
+                    "
+                  >
+                    <div
+                      style="
+                        margin-right: 24px;
+                        position: relative;
+                        flex-shrink: 0;
+                        margin-bottom: calc(var(--spacing) * 0);
+                      "
+                    >
+                      <img
+                        class="art-img"
+                        src="/images/guide-to-typography.avif"
+                        alt=""
+                      />
+                      <div
+                        style="
+                          position: absolute;
+                          top: calc(var(--spacing) * -2);
+                          right: calc(var(--spacing) * -2);
+                          background-color: var(--color-blue-500);
+                          color: var(--color-white);
+                          padding-inline: calc(var(--spacing) * 2);
+                          padding-block: calc(var(--spacing) * 1);
+                          font-size: var(--text-xs);
+                          line-height: var(--text-xs--line-height);
+                          font-weight: var(--font-weight-bold);
+                          border: 2px solid #000;
+                          rotate: -12deg;
+                        "
+                      >
+                        HOT
+                      </div>
+                    </div>
+
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          margin-bottom: calc(var(--spacing) * 3);
+                          background-color: var(--color-green-300);
+                          border: 2px solid #000;
+                          box-shadow: 3px 3px #000;
+                          font-weight: var(--font-weight-bold);
+                          font-size: var(--text-xs);
+                          line-height: var(--text-xs--line-height);
+                          padding-block: calc(var(--spacing) * 1);
+                          padding-inline: calc(var(--spacing) * 3);
+                          rotate: -1deg;
+                          display: inline-block;
+                        "
+                      >
+                        DESIGN
+                      </div>
+                      <h4>Typography That Screams</h4>
+                      <p>
+                        How to choose and implement bold typography that
+                        commands attention without sacrificing readability or
+                        user experience
+                      </p>
+                      <div class="spans">
+                        <span class="sp-one">
+                          <img
+                            src="/images/icons/user-solid-full.png"
+                            alt=""
+                          />BY Arnold Reeve</span
+                        >
+                        <span class="sp-two">
+                          <img
+                            src="/images/icons/calendar-solid-full.png"
+                            alt=""
+                          />JAN 6, 2025</span
+                        >
+                        <span class="sp-three">
+                          <img
+                            src="/images/icons/clock-solid-full.png"
+                            alt=""
+                          />7 MIN READ</span
+                        >
+                        <span class="sp-four">
+                          <img
+                            src="/images/icons/heart-solid-full-red.png"
+                            alt=""
+                          />89</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </article>
+                <article class="thirdy">
+                  <div
+                    style="
+                      display: flex;
+                      flex-direction: row;
+                      align-items: flex-start;
+                    "
+                  >
+                    <div
+                      style="
+                        margin-right: 24px;
+                        position: relative;
+                        flex-shrink: 0;
+                        margin-bottom: calc(var(--spacing) * 0);
+                      "
+                    >
+                      <img
+                        class="art-img"
+                        src="/images/anti-instagram.jpg"
+                        alt=""
+                      />
+                      <div
+                        style="
+                          position: absolute;
+                          top: calc(var(--spacing) * -2);
+                          right: calc(var(--spacing) * -2);
+                          background-color: var(--color-purple-500);
+                          color: var(--color-white);
+                          padding-inline: calc(var(--spacing) * 2);
+                          padding-block: calc(var(--spacing) * 1);
+                          font-size: var(--text-xs);
+                          line-height: var(--text-xs--line-height);
+                          font-weight: var(--font-weight-bold);
+                          border: 2px solid #000;
+                          rotate: 45deg;
+                        "
+                      >
+                        VIRAL
+                      </div>
+                    </div>
+
+                    <div style="flex: 1">
+                      <div
+                        style="
+                          margin-bottom: calc(var(--spacing) * 3);
+                          background-color: var(--color-pink-300);
+                          border: 2px solid #000;
+                          box-shadow: 3px 3px #000;
+                          font-weight: var(--font-weight-bold);
+                          font-size: var(--text-xs);
+                          line-height: var(--text-xs--line-height);
+                          padding-block: calc(var(--spacing) * 1);
+                          padding-inline: calc(var(--spacing) * 3);
+                          rotate: -1deg;
+                          display: inline-block;
+                        "
+                      >
+                        CULTURE
+                      </div>
+                      <h4>The Anti-Instagram Movement</h4>
+                      <p>
+                        Young creators are abandoning polished feeds for raw,
+                        authentic content that celebrates imperfection and real
+                        human connection.
+                      </p>
+                      <div class="spans">
+                        <span class="sp-one">
+                          <img
+                            src="/images/icons/user-solid-full.png"
+                            alt=""
+                          />BY MIKE EDGE</span
+                        >
+                        <span class="sp-two">
+                          <img
+                            src="/images/icons/calendar-solid-full.png"
+                            alt=""
+                          />JAN 4, 2025</span
+                        >
+                        <span class="sp-three">
+                          <img
+                            src="/images/icons/clock-solid-full.png"
+                            alt=""
+                          />4 MIN READ</span
+                        >
+                        <span class="sp-four">
+                          <img
+                            src="/images/icons/heart-solid-full-red.png"
+                            alt=""
+                          />203</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div
+                class="btns-two"
+                style="
+                  margin-top: calc(var(--spacing) * 12);
+                  width: fit-content;
+                  position: relative;
+                  isolation: isolate;
+                "
+              >
+                <button class="btn-load">
+                  <svg
+                    aria-hidden="true"
+                    focusable="false"
+                    data-prefix="fas"
+                    data-icon="plus"
+                    role="img"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 448 512"
+                    data-fa-i2svg=""
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"
+                    ></path>
+                  </svg>
+                  LOAD MORE ARTICLES
+                </button>
+              </div>
+            </div>
+
+            <div style="grid-column: span 1 / span 1">
+              <div style="position: sticky; top: calc(var(--spacing) * 8)">
+                <div
+                  style="
+                    background-color: var(--color-white);
+                    border: 4px solid #000;
+                    box-shadow: 6px 6px #000;
+                    padding: calc(var(--spacing) * 8);
+                    margin-bottom: 32px;
+                  "
+                >
+                  <h4
+                    style="
+                      font-weight: var(--font-weight-black);
+                      font-size: var(--text-3xl);
+                      line-height: var(--text-3xl--line-height);
+                      margin-bottom: calc(var(--spacing) * 6);
+                    "
+                  >
+                    TRENDING NOW
+                  </h4>
+                  <div>
+                    <div class="death">
+                      <span>01</span>
+                      <div style="display: flex; flex-direction: column">
+                        <h5>The Death of Minimalism</h5>
+                        <p>12.5K reads • 🔥 Trending</p>
+                      </div>
+                    </div>
+                    <div class="system">
+                      <span>02</span>
+                      <div style="display: flex; flex-direction: column">
+                        <h5>Chaos as a Design System</h5>
+                        <p>8.2K reads • ⚡ Rising</p>
+                      </div>
+                    </div>
+                    <div class="digital">
+                      <span>03</span>
+                      <div style="display: flex; flex-direction: column">
+                        <h5>Digital Rebellion</h5>
+                        <p>6.7K reads • 💥 Hot</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  style="
+                    background-color: var(--color-white);
+                    border: 4px solid #000;
+                    box-shadow: 6px 6px #000;
+                    padding: calc(var(--spacing) * 8);
+                  "
+                >
+                  <h4
+                    style="
+                      font-weight: var(--font-weight-black);
+                      font-size: var(--text-3xl);
+                      line-height: var(--text-3xl--line-height);
+                      margin-bottom: calc(var(--spacing) * 6);
+                    "
+                  >
+                    CATEGORIES
+                  </h4>
+                  <div>
+                    <span class="tech">TECH (24)</span>
+                    <span class="design">DESIGN (18)</span>
+                    <span class="culture">CULTURE (15)</span>
+                    <span class="opinion">OPINION (12)</span>
+                    <span class="tutorials">TUTORIALS (9)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="authors">
+        <div
+          style="
+            opacity: 0.1;
+            z-index: -10;
+            inset: calc(var(--spacing) * 0);
+            position: relative;
+          "
+        >
+          <div
+            style="
+              background-color: var(--color-black);
+              rotate: 45deg;
+              width: calc(var(--spacing) * 40);
+              height: calc(var(--spacing) * 40);
+              right: calc(var(--spacing) * 10);
+              top: calc(var(--spacing) * 10);
+              position: absolute;
+            "
+          ></div>
+          <div
+            style="
+              background-color: var(--color-red-500);
+              rotate: -12deg;
+              width: calc(var(--spacing) * 32);
+              height: calc(var(--spacing) * 32);
+              left: calc(var(--spacing) * 10);
+              bottom: calc(var(--spacing) * 10);
+              position: absolute;
+            "
+          ></div>
+        </div>
+
+        <div
+          style="
+            padding-inline: calc(var(--spacing) * 6);
+            max-width: var(--container-7xl);
+            margin-inline: auto;
+          "
+        >
+          <div
+            style="text-align: center; margin-bottom: calc(var(--spacing) * 16)"
+          >
+            <h3
+              style="
+                margin-bottom: calc(var(--spacing) * 4);
+                font-weight: var(--font-weight-black);
+                font-size: var(--text-5xl);
+                line-height: var(--text-5xl--line-height);
+              "
+            >
+              MEET THE AUTHORS
+            </h3>
+            <p
+              style="
+                color: var(--color-neutral-600);
+                font-weight: var(--font-weight-semibold);
+                font-size: var(--text-xl);
+                line-height: var(--text-xl--line-height);
+              "
+            >
+              The rebels behind the brutal truth
+            </p>
+            <div
+              style="
+                background-color: var(--color-black);
+                rotate: 1deg;
+                width: calc(var(--spacing) * 32);
+                height: calc(var(--spacing) * 2);
+                margin-top: calc(var(--spacing) * 4);
+                margin-inline: auto;
+              "
+            ></div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(3, minmax(0, 1fr));
+              gap: calc(var(--spacing) * 8);
+            "
+          >
+            <div
+              class="one"
+              style="
+                box-shadow: 6px 6px #000;
+                border: 4px solid #000;
+                transition-duration: 0.3s;
+                text-align: center;
+                padding: calc(var(--spacing) * 8);
+                background-color: var(--color-yellow-100);
+              "
+            >
+              <div
+                style="
+                  position: relative;
+                  margin-bottom: calc(var(--spacing) * 6);
+                "
+              >
+                <img
+                  src="/images/avatar-1.jpg"
+                  alt=""
+                  style="
+                    border: 4px solid #000;
+                    width: calc(var(--spacing) * 32);
+                    height: calc(var(--spacing) * 32);
+                    margin-inline: auto;
+                  "
+                />
+                <div
+                  style="
+                    border: 2px solid #000;
+                    color: var(--color-white);
+                    font-weight: var(--font-weight-bold);
+                    font-size: var(--text-xs);
+                    line-height: var(--text-xs--line-height);
+                    padding-block: calc(var(--spacing) * 1);
+                    padding-inline: calc(var(--spacing) * 2);
+                    background-color: var(--color-red-500);
+                    rotate: 12deg;
+                    right: calc(var(--spacing) * -2);
+                    top: calc(var(--spacing) * -2);
+                    position: absolute;
+                  "
+                >
+                  FOUNDER
+                </div>
+              </div>
+              <h4
+                style="
+                  font-weight: var(--font-weight-black);
+                  font-size: var(--text-3xl);
+                  line-height: var(--text-3xl--line-height);
+                  margin-bottom: calc(var(--spacing) * 2);
+                "
+              >
+                ALEX BRUTAL
+              </h4>
+              <p
+                style="
+                  color: var(--color-neutral-600);
+                  font-weight: var(--font-weight-bold);
+                  margin-bottom: calc(var(--spacing) * 4);
+                "
+              >
+                Tech Critic & Design Rebel
+              </p>
+              <p
+                style="
+                  margin-bottom: calc(var(--spacing) * 6);
+                  line-height: var(--leading-relaxed);
+                "
+              >
+                Destroying conventional wisdom one article at a time. 10+ years
+                fighting the good fight against boring design and corporate BS.
+              </p>
+              <ul
+                style="list-style: none; display: flex; justify-content: center"
+              >
+                <li class="twitt">
+                  <a href="https://twitter.com" target="_blank">
+                    <img
+                      src="/images/icons/twitter-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+                <li class="linked">
+                  <a href="https://linkedin.com" target="_blank">
+                    <img
+                      src="/images/icons/linkedin-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+                <li class="insta">
+                  <a href="https://instaram.com" target="_blank">
+                    <img
+                      src="/images/icons/instagram-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div
+              class="two"
+              style="
+                box-shadow: 6px 6px #000;
+                border: 4px solid #000;
+                transition-duration: 0.3s;
+                text-align: center;
+                padding: calc(var(--spacing) * 8);
+                background-color: var(--color-green-100);
+              "
+            >
+              <div
+                style="
+                  position: relative;
+                  margin-bottom: calc(var(--spacing) * 6);
+                "
+              >
+                <img
+                  src="/images/avatar-2.jpg"
+                  alt=""
+                  style="
+                    border: 4px solid #000;
+                    width: calc(var(--spacing) * 32);
+                    height: calc(var(--spacing) * 32);
+                    margin-inline: auto;
+                  "
+                />
+                <div
+                  style="
+                    border: 2px solid #000;
+                    color: var(--color-white);
+                    font-weight: var(--font-weight-bold);
+                    font-size: var(--text-xs);
+                    line-height: var(--text-xs--line-height);
+                    padding-block: calc(var(--spacing) * 1);
+                    padding-inline: calc(var(--spacing) * 2);
+                    background-color: var(--color-blue-500);
+                    rotate: -12deg;
+                    right: calc(var(--spacing) * -2);
+                    top: calc(var(--spacing) * -2);
+                    position: absolute;
+                  "
+                >
+                  LED
+                </div>
+              </div>
+              <h4
+                style="
+                  font-weight: var(--font-weight-black);
+                  font-size: var(--text-3xl);
+                  line-height: var(--text-3xl--line-height);
+                  margin-bottom: calc(var(--spacing) * 2);
+                "
+              >
+                Arnold Reeve
+              </h4>
+              <p
+                style="
+                  color: var(--color-neutral-600);
+                  font-weight: var(--font-weight-bold);
+                  margin-bottom: calc(var(--spacing) * 4);
+                "
+              >
+                UX Anarchist & Visual Provocateur
+              </p>
+              <p
+                style="
+                  margin-bottom: calc(var(--spacing) * 6);
+                  line-height: var(--leading-relaxed);
+                "
+              >
+                Challenging design norms and creating chaos that actually works.
+                Former corporate designer turned rebel with a cause.
+              </p>
+              <ul
+                style="list-style: none; display: flex; justify-content: center"
+              >
+                <li class="twitt">
+                  <a href="https://twitter.com" target="_blank">
+                    <img
+                      src="/images/icons/twitter-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+                <li class="linked">
+                  <a href="https://linkedin.com" target="_blank">
+                    <img
+                      src="/images/icons/linkedin-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+                <li class="insta">
+                  <a href="https://instaram.com" target="_blank">
+                    <img
+                      src="/images/icons/instagram-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div
+              class="three"
+              style="
+                box-shadow: 6px 6px #000;
+                border: 4px solid #000;
+                transition-duration: 0.3s;
+                text-align: center;
+                padding: calc(var(--spacing) * 8);
+                background-color: var(--color-pink-100);
+              "
+            >
+              <div
+                style="
+                  position: relative;
+                  margin-bottom: calc(var(--spacing) * 6);
+                "
+              >
+                <img
+                  src="/images/avatar-3.jpg"
+                  alt=""
+                  style="
+                    border: 4px solid #000;
+                    width: calc(var(--spacing) * 32);
+                    height: calc(var(--spacing) * 32);
+                    margin-inline: auto;
+                  "
+                />
+                <div
+                  style="
+                    border: 2px solid #000;
+                    color: var(--color-white);
+                    font-weight: var(--font-weight-bold);
+                    font-size: var(--text-xs);
+                    line-height: var(--text-xs--line-height);
+                    padding-block: calc(var(--spacing) * 1);
+                    padding-inline: calc(var(--spacing) * 2);
+                    background-color: var(--color-purple-500);
+                    rotate: 45deg;
+                    right: calc(var(--spacing) * -2);
+                    top: calc(var(--spacing) * -2);
+                    position: absolute;
+                  "
+                >
+                  VIRAL
+                </div>
+              </div>
+              <h4
+                style="
+                  font-weight: var(--font-weight-black);
+                  font-size: var(--text-3xl);
+                  line-height: var(--text-3xl--line-height);
+                  margin-bottom: calc(var(--spacing) * 2);
+                "
+              >
+                MIKE EDGE
+              </h4>
+              <p
+                style="
+                  color: var(--color-neutral-600);
+                  font-weight: var(--font-weight-bold);
+                  margin-bottom: calc(var(--spacing) * 4);
+                "
+              >
+                Cultural Critic & Trend Destroyer
+              </p>
+              <p
+                style="
+                  margin-bottom: calc(var(--spacing) * 6);
+                  line-height: var(--leading-relaxed);
+                "
+              >
+                Dissecting digital culture and exposing the truth behind viral
+                trends. No filter, just facts that cut through the noise.
+              </p>
+              <ul
+                style="list-style: none; display: flex; justify-content: center"
+              >
+                <li class="twitt">
+                  <a href="https://twitter.com" target="_blank">
+                    <img
+                      src="/images/icons/twitter-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+                <li class="linked">
+                  <a href="https://linkedin.com" target="_blank">
+                    <img
+                      src="/images/icons/linkedin-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+                <li class="insta">
+                  <a href="https://instaram.com" target="_blank">
+                    <img
+                      src="/images/icons/instagram-brands-solid-full.png"
+                      alt=""
+                      style="
+                        font-size: var(--text-lg);
+                        line-height: var(--text-lg--line-height);
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                      "
+                    />
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="community">
+        <div
+          style="
+            max-width: var(--container-7xl);
+            margin-inline: auto;
+            padding-inline: calc(var(--spacing) * 6);
+          "
+        >
+          <div
+            style="text-align: center; margin-bottom: calc(var(--spacing) * 16)"
+          >
+            <h3
+              style="
+                font-weight: var(--font-weight-black);
+                font-size: var(--text-5xl);
+                line-height: var(--text-5xl--line-height);
+                margin-bottom: calc(var(--spacing) * 4);
+              "
+            >
+              JOIN THE REBELLION
+            </h3>
+            <p
+              style="
+                font-size: var(--text-xl);
+                line-height: var(--text-xl--line-height);
+                font-weight: var(--font-weight-semibold);
+                color: var(--color-neutral-600);
+              "
+            >
+              Where rebels gather to change the digital world
+            </p>
+            <div
+              style="
+                width: calc(var(--spacing) * 32);
+                height: calc(var(--spacing) * 2);
+                background-color: var(--color-black);
+                margin-inline: auto;
+                margin-top: calc(var(--spacing) * 4);
+                rotate: -1deg;
+              "
+            ></div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+              gap: calc(var(--spacing) * 16);
+              align-items: center;
+            "
+          >
+            <div>
+              <h4
+                style="
+                  font-size: var(--text-4xl);
+                  line-height: var(--text-4xl--line-height);
+                  font-weight: var(--font-weight-black);
+                  margin-bottom: calc(var(--spacing) * 8);
+                "
+              >
+                BECOME PART OF SOMETHING BIGGER
+              </h4>
+              <p
+                style="
+                  font-size: var(--text-xl);
+                  margin-bottom: calc(var(--spacing) * 8);
+                  line-height: var(--leading-relaxed);
+                  font-weight: var(--font-weight-semibold);
+                  background-color: var(--color-white);
+                  padding: calc(var(--spacing) * 4);
+                  border: 2px solid #000;
+                  box-shadow: 3px 3px #000;
+                "
+              >
+                Join thousands of designers, developers, and digital rebels who
+                are tired of the same old boring content. Our community is where
+                raw ideas meet bold execution and real change happens.
+              </p>
+              <div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      width: calc(var(--spacing) * 12);
+                      height: calc(var(--spacing) * 12);
+                      flex-shrink: 0;
+                      background-color: var(--color-red-500);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      border: 2px solid #000;
+                      margin-right: 16px;
+                    "
+                  >
+                    <img
+                      src="/images/icons/check-solid-full.png"
+                      alt=""
+                      style="
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                        font-size: var(--text-xl);
+                        line-height: var(--text-xl--line-height);
+                      "
+                    />
+                  </div>
+                  <span
+                    style="
+                      font-weight: var(--font-weight-semibold);
+                      font-size: var(--text-lg);
+                      line-height: var(--text-lg--line-height);
+                    "
+                    >Weekly brutal insights newsletter with exclusive
+                    content</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      width: calc(var(--spacing) * 12);
+                      height: calc(var(--spacing) * 12);
+                      flex-shrink: 0;
+                      background-color: var(--color-blue-500);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      border: 2px solid #000;
+                      margin-right: 16px;
+                    "
+                  >
+                    <img
+                      src="/images/icons/discord-brands-solid-full.png"
+                      alt=""
+                      style="
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                        font-size: var(--text-xl);
+                        line-height: var(--text-xl--line-height);
+                      "
+                    />
+                  </div>
+                  <span
+                    style="
+                      font-weight: var(--font-weight-semibold);
+                      font-size: var(--text-lg);
+                      line-height: var(--text-lg--line-height);
+                    "
+                    >Exclusive community Discord access for real-time
+                    discussions</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      width: calc(var(--spacing) * 12);
+                      height: calc(var(--spacing) * 12);
+                      flex-shrink: 0;
+                      background-color: var(--color-purple-500);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      border: 2px solid #000;
+                      margin-right: 16px;
+                    "
+                  >
+                    <img
+                      src="/images/icons/star-solid-full-white.png"
+                      alt=""
+                      style="
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                        font-size: var(--text-xl);
+                        line-height: var(--text-xl--line-height);
+                      "
+                    />
+                  </div>
+                  <span
+                    style="
+                      font-weight: var(--font-weight-semibold);
+                      font-size: var(--text-lg);
+                      line-height: var(--text-lg--line-height);
+                    "
+                    >Early access to new articles before they go public</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <div
+                    style="
+                      width: calc(var(--spacing) * 12);
+                      height: calc(var(--spacing) * 12);
+                      flex-shrink: 0;
+                      background-color: var(--color-green-500);
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      border: 2px solid #000;
+                      margin-right: 16px;
+                    "
+                  >
+                    <img
+                      src="/images/icons/pen-solid-full.png"
+                      alt=""
+                      style="
+                        display: var(--fa-display, inline-block);
+                        height: 1em;
+                        vertical-align: -0.125em;
+                        font-size: var(--text-xl);
+                        line-height: var(--text-xl--line-height);
+                      "
+                    />
+                  </div>
+                  <span
+                    style="
+                      font-weight: var(--font-weight-semibold);
+                      font-size: var(--text-lg);
+                      line-height: var(--text-lg--line-height);
+                    "
+                    >Submit your own brutal takes and get featured</span
+                  >
+                </div>
+              </div>
+              <div
+                class="btns-two"
+                style="
+                  margin-top: calc(var(--spacing) * 12);
+                  width: fit-content;
+                  position: relative;
+                  isolation: isolate;
+                "
+              >
+                <button class="btn-join">
+                  <img src="/images/icons/rocket-solid-full.png" alt="" />
+                  JOIN NOW - IT'S FREE
+                </button>
+              </div>
+            </div>
+
+            <div
+              style="
+                box-shadow: 6px 6px #000;
+                border: 4px solid #000;
+                padding: calc(var(--spacing) * 10);
+                background-color: var(--color-white);
+              "
+            >
+              <h5
+                style="
+                  font-size: var(--text-3xl);
+                  line-height: var(--text-3xl--line-height) 1.2;
+                  font-weight: var(--font-weight-black);
+                  margin-bottom: calc(var(--spacing) * 8);
+                "
+              >
+                WHAT REBELS ARE SAYING
+              </h5>
+              <div>
+                <div
+                  style="
+                    border: 2px solid #000;
+                    padding: calc(var(--spacing) * 4);
+                    background-color: var(--color-red-50);
+                    padding-left: calc(var(--spacing) * 6);
+                    margin-bottom: 32px;
+                  "
+                >
+                  <p
+                    style="
+                      margin-bottom: calc(var(--spacing) * 4);
+                      font-weight: var(--font-weight-semibold);
+                      line-height: var(--leading-relaxed);
+                      font-size: var(--text-lg);
+                    "
+                  >
+                    "Finally, a blog that tells it like it is. No corporate BS,
+                    just pure truth about what's really happening in tech. This
+                    is the wake-up call our industry needed."
+                  </p>
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: calc(var(--spacing) * 4);
+                    "
+                  >
+                    <img
+                      src="/images/avatar-4.avif"
+                      alt=""
+                      style="
+                        width: calc(var(--spacing) * 12);
+                        height: calc(var(--spacing) * 12);
+                        border: 2px solid #000;
+                      "
+                    />
+                    <div style="display: flex; flex-direction: column">
+                      <div
+                        style="
+                          font-weight: var(--font-weight-bold);
+                          font-size: var(--text-lg);
+                          line-height: var(--text-lg--line-height);
+                        "
+                      >
+                        Mark T.
+                      </div>
+                      <div
+                        style="
+                          font-size: var(--text-sm);
+                          line-height: var(--text-sm--line-height);
+                          color: var(--color-neutral-600);
+                        "
+                      >
+                        Senior Designer at Meta
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    border: 2px solid #000;
+                    padding: calc(var(--spacing) * 4);
+                    background-color: var(--color-blue-50);
+                    padding-left: calc(var(--spacing) * 6);
+                    margin-bottom: 32px;
+                  "
+                >
+                  <p
+                    style="
+                      margin-bottom: calc(var(--spacing) * 4);
+                      font-weight: var(--font-weight-semibold);
+                      line-height: var(--leading-relaxed);
+                      font-size: var(--text-lg);
+                    "
+                  >
+                    "The UX Review changed how I think about design. It's raw,
+                    honest, and exactly what our industry needs. Every article
+                    challenges my assumptions."
+                  </p>
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: calc(var(--spacing) * 4);
+                    "
+                  >
+                    <img
+                      src="/images/avatar-5.jpg"
+                      alt=""
+                      style="
+                        width: calc(var(--spacing) * 12);
+                        height: calc(var(--spacing) * 12);
+                        border: 2px solid #000;
+                      "
+                    />
+                    <div style="display: flex; flex-direction: column">
+                      <div
+                        style="
+                          font-weight: var(--font-weight-bold);
+                          font-size: var(--text-lg);
+                          line-height: var(--text-lg--line-height);
+                        "
+                      >
+                        ALEX M.
+                      </div>
+                      <div
+                        style="
+                          font-size: var(--text-sm);
+                          line-height: var(--text-sm--line-height);
+                          color: var(--color-neutral-600);
+                        "
+                      >
+                        Lead Developer at Stripe
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div
+                  style="
+                    border: 2px solid #000;
+                    padding: calc(var(--spacing) * 4);
+                    background-color: var(--color-purple-50);
+                    padding-left: calc(var(--spacing) * 6);
+                  "
+                >
+                  <p
+                    style="
+                      margin-bottom: calc(var(--spacing) * 4);
+                      font-weight: var(--font-weight-semibold);
+                      line-height: var(--leading-relaxed);
+                      font-size: var(--text-lg);
+                    "
+                  >
+                    "The most authentic voice in digital culture. Every article
+                    challenges my assumptions and makes me think differently
+                    about the work I do."
+                  </p>
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: calc(var(--spacing) * 4);
+                    "
+                  >
+                    <img
+                      src="/images/avatar-6.avif"
+                      alt=""
+                      style="
+                        width: calc(var(--spacing) * 12);
+                        height: calc(var(--spacing) * 12);
+                        border: 2px solid #000;
+                      "
+                    />
+                    <div style="display: flex; flex-direction: column">
+                      <div
+                        style="
+                          font-weight: var(--font-weight-bold);
+                          font-size: var(--text-lg);
+                          line-height: var(--text-lg--line-height);
+                        "
+                      >
+                        James K.
+                      </div>
+                      <div
+                        style="
+                          font-size: var(--text-sm);
+                          line-height: var(--text-sm--line-height);
+                          color: var(--color-neutral-600);
+                        "
+                      >
+                        Creative Director at Adobe
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div
+        style="
+          padding-inline: calc(var(--spacing) * 6);
+          max-width: var(--container-7xl);
+          margin-inline: auto;
+        "
+      >
+        <div class="footer-columns">
+          <!-- Column 1: About -->
+          <div class="footer-about">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                margin-bottom: calc(var(--spacing) * 8);
+              "
+            >
+              <div
+                style="
+                  border: 2px solid #000;
+                  background-color: var(--color-white);
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  width: calc(var(--spacing) * 16);
+                  height: calc(var(--spacing) * 16);
+                  margin-right: 16px;
+                "
+              >
+                <img
+                  src="/images/icons/pen-nib-solid-full.png"
+                  alt=""
+                  style="
+                    display: var(--fa-display, inline-block);
+                    overflow: visible;
+                    vertical-align: -0.125em;
+                  "
+                />
+              </div>
+              <h1
+                style="
+                  color: var(--color-white);
+                  font-weight: var(--font-weight-black);
+                  font-size: var(--text-3xl);
+                  line-height: var(--tw-leading, var(--text-3xl--line-height));
+                "
+              >
+                THE UX REVIEW
+              </h1>
+            </div>
+
+            <p>
+              Raw, unfiltered thoughts on tech, design, and digital culture. No
+              compromise, no corporate speak, just brutal truth that matters.
+            </p>
+          </div>
+
+          <!-- Column 2: Categories -->
+          <div class="footer-categories">
+            <h4>CATEGORIES</h4>
+            <ul>
+              <li style="margin-bottom: 16px"><a href="#">TECH</a></li>
+              <li style="margin-bottom: 16px"><a href="#">DESIGN</a></li>
+              <li style="margin-bottom: 16px"><a href="#">CULTURE</a></li>
+              <li style="margin-bottom: 16px"><a href="#">OPINION</a></li>
+              <li><a href="#">TUTORIALS</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Newsletter -->
+          <div class="footer-newsletter">
+            <h4>NEWSLETTER</h4>
+            <p>
+              Get brutal insights delivered weekly. No spam, just truth that
+              cuts through the noise.
+            </p>
+            <form>
+              <input type="email" placeholder="YOUR EMAIL ADDRESS" required />
+              <button type="submit">SUBSCRIBE</button>
+            </form>
+          </div>
+        </div>
+
+        <div
+          style="
+            padding-top: calc(var(--spacing) * 8);
+            border-top: 2px solid var(--color-white);
+          "
+        >
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+            "
+          >
+            <p
+              style="
+                margin-bottom: calc(var(--spacing) * 0);
+                font-weight: var(--font-weight-semibold);
+                font-size: var(--text-lg);
+                line-height: var(--tw-leading, var(--text-lg--line-height));
+              "
+            >
+              © 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.
+            </p>
+            <div style="display: flex">
+              <a
+                href="#"
+                style="
+                  cursor: pointer;
+                  font-weight: var(--font-weight-semibold);
+                  transition-property: all;
+                  transition-timing-function: var(
+                    --tw-ease,
+                    var(--default-transition-timing-function)
+                  );
+                  transition-duration: var(
+                    --tw-duration,
+                    var(--default-transition-duration)
+                  );
+                  margin-right: 32px;
+                "
+                >PRIVACY POLICY</a
+              >
+              <a
+                href="#"
+                style="
+                  cursor: pointer;
+                  font-weight: var(--font-weight-semibold);
+                  transition-property: all;
+                  transition-timing-function: var(
+                    --tw-ease,
+                    var(--default-transition-timing-function)
+                  );
+                  transition-duration: var(
+                    --tw-duration,
+                    var(--default-transition-duration)
+                  );
+                  margin-right: 32px;
+                "
+                >TERMS OF USE</a
+              >
+              <a
+                href="#"
+                style="
+                  cursor: pointer;
+                  font-weight: var(--font-weight-semibold);
+                  transition-property: all;
+                  transition-timing-function: var(
+                    --tw-ease,
+                    var(--default-transition-timing-function)
+                  );
+                  transition-duration: var(
+                    --tw-duration,
+                    var(--default-transition-duration)
+                  );
+                "
+                >COOKIE POLICY</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
